@@ -124,7 +124,7 @@ export default function PropertyRegister() {
     setUsers(updatedUsers);
   };
 
-  // ✅ create app key API call + email
+  //  create app key API call + email
   const sendEmail = async (u) => {
     if (!u.fullName || !u.contact || !u.email || !u.role) {
       return alert("Fill all details before sending email");

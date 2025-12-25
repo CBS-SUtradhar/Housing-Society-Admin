@@ -8,8 +8,8 @@ import { UserContext } from "../context/UserContext";
 
 const Login = () => {
   const { setUser } = useContext(UserContext); // ✅ UserContext
-  const [email, setEmail] = useState("rani@gmail.com");
-  const [password, setPassword] = useState("Rani@1234");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
   const [remember, setRemember] = useState(false);
   const [errorMessage, setErrorMessage] = useState("");
@@ -168,3 +168,4 @@ const styles = {
 };
 
 export default Login;
+

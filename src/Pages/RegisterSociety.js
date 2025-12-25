@@ -9,7 +9,7 @@ import {
   GetWingApi,
   getCommonMasterApi
 } from "../APICall/APIService";
-import { SocietyAdminInvitationApi } from "../APICall/APICall.jsx";
+import { SocietyAdminInvitationApi } from "../APICall/APICall";
 
 const flatPatternOptions = ["1RK", "1BHK", "2BHK", "3BHK"];
 
@@ -323,14 +323,15 @@ export default RegisterSociety;
 //   AppSocietyApi,
 //   GetBuildingApi,
 //   AddBuildingApi,
-//   AddWingApi,
 //   GetWingApi,
+//   AddWingApi,
 //   getCommonMasterApi,
-// } from "../APICall/APIService";
+// } from"../APICall/APIService";
 // import { SocietyAdminInvitationApi } from "../APICall/APICall";
 
 // // sutra-library imports
 // import { TextInput, NumberInput, DateInput, CBSDropdown } from "sutra-library";
+// import {  } from "../APICall/APIService";
 
 // const flatPatternOptions = ["1RK", "1BHK", "2BHK", "3BHK"];
 

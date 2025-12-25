@@ -718,7 +718,7 @@ const Sidebar = ({ open, setOpen, isMobile }) => {
       : []),
     { icon: <FaListAlt />, label: "Society List", to: "/society-list" },
     { icon: <FaUsers />, label: "All Properties", to: "/AllPropertyFlat" },
-    { icon: <FaBullhorn />, label: "Society Notice", to: "/society-notice" },
+    { icon: <FaBullhorn />, label: "Society Notice", to: "" },
     { icon: <FaChartLine />, label: "Reports & Analytics", to: "/reports" },
     { icon: <FaBell />, label: "Notifications", to: "/notifications" },
     { icon: <FaCog />, label: "Settings", to: "/settings" },
